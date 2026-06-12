@@ -10,9 +10,7 @@ It is primarily centered around the [MicroflashOS lore file](https://knbn1.githu
 
 Please read the disclaimer before installing.
 
-Code is licensed under the GPL-3.0 license, you are free to make your own derivative/fork of MicroflashOS.
-
-Documentation is correct according to the latest version in GitHub Releases.
+Code is licensed under the AGPL-3.0 license, you are free to make your own derivative/fork of MicroflashOS.
 
 ---
 
