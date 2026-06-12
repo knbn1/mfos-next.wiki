@@ -1,16 +1,18 @@
 # Welcome to MicroflashOS Next!
 
+Welcome to MicroflashOS Next!
+
 Microflash Operating System Next (MicroflashOS Next or mfos-next) is a "fantasy operating system" made in Batch.
 
-**For simplicity's sake MicroflashOS Next will still be referred to as MicroflashOS.**
+This "Next" variant is the (official) continuation of [the legacy MicroflashOS](https://github.com/knbn1/mfos), redesigned for the future with tons of fixes and upgrades.
 
-This "Next" variant is the (official) continuation of [the legacy operating system](https://github.com/knbn1/mfos), redesigned for the future with tons of fixes and upgrades.
+For simplicity's sake MicroflashOS Next will still be referred to as MicroflashOS throughout the wiki, and the old version will simply be called the "legacy" MicroflashOS.
 
-It is primarily centered around the [MicroflashOS lore file](https://knbn1.github.io/sitefiles/microflash/mfos-lore.txt), as a result any names mentioned in the code are references to the lore.
+It is primarily centered around [the MicroflashOS lore file](https://knbn1.github.io/sitefiles/microflash/mfos-lore.txt), as a result any names mentioned in the code are references to the lore.
 
-Please read the disclaimer before installing.
+Please read [the disclaimer](https://github.com/knbn1/mfos-next/wiki#disclaimer) before installing.
 
-Code is licensed under the AGPL-3.0 license, you are free to make your own derivative/fork of MicroflashOS.
+Code is licensed under the AGPL-3.0 license.
 
 ---
 
