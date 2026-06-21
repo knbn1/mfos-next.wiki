@@ -30,6 +30,8 @@ At the same time however, I've tried my best to make it feel like an actual oper
 
 I know the code may be... bad at times but I'm working on improving my skills! Repetition, unoptimized code, it's all part of the process of learning!
 
-That said, feel free to reach out (contact info is on [my website](https://knbn1.github.io)) if you think I could improve something. Or if you just wanna share some words of encouragement. If you want to analyse/break down my code, feel free to! It isn't obfuscated in the slightest, quite the opposite actually as I commented the code to oblivion.
+That said, feel free to reach out (contact info is on [my website](https://knbn1.github.io)) or open a pull request if you think I could improve something. Or if you just wanna share some words of encouragement. If you want to analyse/break down my code, feel free to! It isn't obfuscated in the slightest, quite the opposite actually as I commented the code to oblivion. 
+
+Pro tip! READ THE LOG FILE!!!!
 
 -knb
